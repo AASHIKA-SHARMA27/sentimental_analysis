@@ -69,7 +69,7 @@ Sentiment_Analysis/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/maurya-prashant/Sentiment_Analysis.git
+git clone https://github.com/AASHIKA-SHARMA27/Sentiment_Analysis.git
 ```
 
 ### Navigate to the project folder
